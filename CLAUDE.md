@@ -409,9 +409,15 @@ ls -la assets/fip-[number]/
 - NEVER create files unless absolutely necessary
 - ALWAYS prefer editing existing files
 - NEVER proactively create FIPs or documentation files unless requested
-- ALWAYS ask the users permission to `git mv`, `git add`, `git push`, or `git commit`
+- Use the `/quick-commit` slash command for git add/commit operations; use the `/recursive-push` command for git push operations. Do not run `git add`, `git commit`, or `git push` directly unless explicitly requested.
+- `git mv` is permitted but requires user confirmation.
+- Never discard user changes; avoid destructive git commands.
 - Follow F1R3FLY.io's documentation-first methodology for all FIPs
 - Follow industry-standard FIP processes (modeled after EIP/BIP)
 - Ensure all FIPs include required sections and metadata
 - Ask for clarification when requirements are unclear
 - Validate FIP structure and format before submission
+
+## Attributions
+
+- Do not include any references to Claude co-authoring commits or code.
